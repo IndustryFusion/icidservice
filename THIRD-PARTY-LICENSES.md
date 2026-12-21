@@ -39,7 +39,7 @@ No third-party files are known in this repository.
 | [@types/whatwg-url](https://www.npmjs.com/package/@types/whatwg-url/v/11.0.4) | 11.0.4 | npm | MIT | [1f17794ed0](#text-1f17794ed0) |
 | [abbrev](https://www.npmjs.com/package/abbrev/v/1.1.1) | 1.1.1 | npm | ISC | [551b535bfc](#text-551b535bfc) |
 | [accepts](https://www.npmjs.com/package/accepts/v/1.3.8) | 1.3.8 | npm | MIT | [167b1b8a28](#text-167b1b8a28) |
-| [agent-base](https://www.npmjs.com/package/agent-base/v/6.0.2) | 6.0.2 | npm | MIT | none in the package |
+| [agent-base](https://www.npmjs.com/package/agent-base/v/6.0.2) | 6.0.2 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [ansi-regex](https://www.npmjs.com/package/ansi-regex/v/5.0.1) | 5.0.1 | npm | MIT | [27c00024b6](#text-27c00024b6) |
 | [ansi-styles](https://www.npmjs.com/package/ansi-styles/v/4.3.0) | 4.3.0 | npm | MIT | [27c00024b6](#text-27c00024b6) |
 | [append-field](https://www.npmjs.com/package/append-field/v/1.0.0) | 1.0.0 | npm | MIT | [72a25b4380](#text-72a25b4380) |
@@ -69,14 +69,14 @@ No third-party files are known in this repository.
 | [combined-stream](https://www.npmjs.com/package/combined-stream/v/1.0.8) | 1.0.8 | npm | MIT | [3bff9193e5](#text-3bff9193e5) |
 | [concat-map](https://www.npmjs.com/package/concat-map/v/0.0.1) | 0.0.1 | npm | MIT | [3a0e5d4f54](#text-3a0e5d4f54) |
 | [concat-stream](https://www.npmjs.com/package/concat-stream/v/1.6.2) | 1.6.2 | npm | MIT | [fd3840f69e](#text-fd3840f69e) |
-| [consola](https://www.npmjs.com/package/consola/v/2.15.3) | 2.15.3 | npm | MIT | none in the package |
+| [consola](https://www.npmjs.com/package/consola/v/2.15.3) | 2.15.3 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [console-control-strings](https://www.npmjs.com/package/console-control-strings/v/1.1.0) | 1.1.0 | npm | ISC | [43105b4ac5](#text-43105b4ac5) |
 | [content-disposition](https://www.npmjs.com/package/content-disposition/v/0.5.4) | 0.5.4 | npm | MIT | [27ae2f0c0e](#text-27ae2f0c0e) |
 | [content-type](https://www.npmjs.com/package/content-type/v/1.0.5) | 1.0.5 | npm | MIT | [7cdcc9d98f](#text-7cdcc9d98f) |
 | [cookie](https://www.npmjs.com/package/cookie/v/0.4.1) | 0.4.1 | npm | MIT | [fb8efe7d38](#text-fb8efe7d38) |
 | [cookie](https://www.npmjs.com/package/cookie/v/0.5.0) | 0.5.0 | npm | MIT | [fb8efe7d38](#text-fb8efe7d38) |
 | [cookie-parser](https://www.npmjs.com/package/cookie-parser/v/1.4.6) | 1.4.6 | npm | MIT | [5485e4694d](#text-5485e4694d) |
-| [cookie-signature](https://www.npmjs.com/package/cookie-signature/v/1.0.6) | 1.0.6 | npm | MIT | none in the package |
+| [cookie-signature](https://www.npmjs.com/package/cookie-signature/v/1.0.6) | 1.0.6 | npm | MIT | [2a5628ec80](#text-2a5628ec80) |
 | [core-util-is](https://www.npmjs.com/package/core-util-is/v/1.0.3) | 1.0.3 | npm | MIT | [db639e83de](#text-db639e83de) |
 | [cors](https://www.npmjs.com/package/cors/v/2.8.5) | 2.8.5 | npm | MIT | [2821e3501d](#text-2821e3501d) |
 | [countries-list](https://www.npmjs.com/package/countries-list/v/3.1.0) | 3.1.0 | npm | MIT | [44a35a1e7e](#text-44a35a1e7e) |
@@ -115,13 +115,13 @@ No third-party files are known in this repository.
 | [has-unicode](https://www.npmjs.com/package/has-unicode/v/2.0.1) | 2.0.1 | npm | ISC | [43105b4ac5](#text-43105b4ac5) |
 | [hasown](https://www.npmjs.com/package/hasown/v/2.0.0) | 2.0.0 | npm | MIT | [0dd525732c](#text-0dd525732c) |
 | [http-errors](https://www.npmjs.com/package/http-errors/v/2.0.0) | 2.0.0 | npm | MIT | [c3d9ee39f8](#text-c3d9ee39f8) |
-| [https-proxy-agent](https://www.npmjs.com/package/https-proxy-agent/v/5.0.1) | 5.0.1 | npm | MIT | none in the package |
+| [https-proxy-agent](https://www.npmjs.com/package/https-proxy-agent/v/5.0.1) | 5.0.1 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [iconv-lite](https://www.npmjs.com/package/iconv-lite/v/0.4.24) | 0.4.24 | npm | MIT | [2260abee78](#text-2260abee78) |
 | [inflight](https://www.npmjs.com/package/inflight/v/1.0.6) | 1.0.6 | npm | ISC | [b62dc2435a](#text-b62dc2435a) |
 | [inherits](https://www.npmjs.com/package/inherits/v/2.0.4) | 2.0.4 | npm | ISC | [b62dc2435a](#text-b62dc2435a) |
 | [ipaddr.js](https://www.npmjs.com/package/ipaddr.js/v/1.9.1) | 1.9.1 | npm | MIT | [bcd2c2778c](#text-bcd2c2778c) |
 | [is-fullwidth-code-point](https://www.npmjs.com/package/is-fullwidth-code-point/v/3.0.0) | 3.0.0 | npm | MIT | [27c00024b6](#text-27c00024b6) |
-| [isarray](https://www.npmjs.com/package/isarray/v/1.0.0) | 1.0.0 | npm | MIT | none in the package |
+| [isarray](https://www.npmjs.com/package/isarray/v/1.0.0) | 1.0.0 | npm | MIT | [ce22d78fcb](#text-ce22d78fcb) |
 | [iterare](https://www.npmjs.com/package/iterare/v/1.2.1) | 1.2.1 | npm | ISC | [c850520557](#text-c850520557) |
 | [js-yaml](https://www.npmjs.com/package/js-yaml/v/4.1.0) | 4.1.0 | npm | MIT | [e9b4680b70](#text-e9b4680b70) |
 | [kareem](https://www.npmjs.com/package/kareem/v/2.5.1) | 2.5.1 | npm | Apache-2.0 | [47c346a0e3](#text-47c346a0e3) |
@@ -203,7 +203,7 @@ No third-party files are known in this repository.
 | [swagger-ui-dist](https://www.npmjs.com/package/swagger-ui-dist/v/5.18.2) | 5.18.2 | npm | Apache-2.0 | [0ffddef9e4](#text-0ffddef9e4) [8bd0d73c22](#text-8bd0d73c22) |
 | [tar](https://www.npmjs.com/package/tar/v/6.2.0) | 6.2.0 | npm | ISC | [338948ed75](#text-338948ed75) |
 | [toidentifier](https://www.npmjs.com/package/toidentifier/v/1.0.1) | 1.0.1 | npm | MIT | [b3bebfba62](#text-b3bebfba62) |
-| [tr46](https://www.npmjs.com/package/tr46/v/0.0.3) | 0.0.3 | npm | MIT | none in the package |
+| [tr46](https://www.npmjs.com/package/tr46/v/0.0.3) | 0.0.3 | npm | MIT | none in the package; general text: [MIT](https://spdx.org/licenses/MIT.html) |
 | [tr46](https://www.npmjs.com/package/tr46/v/4.1.1) | 4.1.1 | npm | MIT | [a3ed0c1e6b](#text-a3ed0c1e6b) |
 | [tslib](https://www.npmjs.com/package/tslib/v/2.6.2) | 2.6.2 | npm | 0BSD | [6e38f558fa](#text-6e38f558fa) |
 | [tslib](https://www.npmjs.com/package/tslib/v/2.8.1) | 2.8.1 | npm | 0BSD | [6e38f558fa](#text-6e38f558fa) |
@@ -2260,6 +2260,37 @@ TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 ~~~
 
+### Text 2a5628ec80
+
+Of cookie-signature 1.0.6
+
+~~~text
+## License
+
+(The MIT License)
+
+Copyright (c) 2012 LearnBoost &lt;tj@learnboost.com&gt;
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+'Software'), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED 'AS IS', WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+~~~
+
 ### Text db639e83de
 
 Of core-util-is 1.0.3
@@ -3351,6 +3382,36 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+~~~
+
+### Text ce22d78fcb
+
+Of isarray 1.0.0
+
+~~~text
+## License
+
+(MIT)
+
+Copyright (c) 2013 Julian Gruber &lt;julian@juliangruber.com&gt;
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ~~~
 
 ### Text c850520557
